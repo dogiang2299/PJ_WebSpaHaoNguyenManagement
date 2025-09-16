@@ -1,0 +1,1238 @@
+{
+	"info": {
+		"_postman_id": "b4807eb1-e13b-4fe6-b171-0c58a382e0b8",
+		"name": "SpaTriLieuDongYHaoNguyen",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40679296"
+	},
+	"item": [
+		{
+			"name": "BacLuongSpa",
+			"item": [
+				{
+					"name": "api/BacLuongSpa",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/BacLuongSpa",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"BacLuongSpa"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "api/BacLuongSpa/:id",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{API_PREFIX01}}/BacLuongSpa",
+							"host": [
+								"{{API_PREFIX01}}"
+							],
+							"path": [
+								"BacLuongSpa"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "api/BacLuongSpa",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{API_PREFIX01}}/BacLuongSpa",
+							"host": [
+								"{{API_PREFIX01}}"
+							],
+							"path": [
+								"BacLuongSpa"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "api/BacLuongSpa/:id",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{API_PREFIX01}}/BacLuongSpa",
+							"host": [
+								"{{API_PREFIX01}}"
+							],
+							"path": [
+								"BacLuongSpa"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "BangLuong",
+			"item": [
+				{
+					"name": "api/BangLuong",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/BangLuong",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"BangLuong"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "api/BangLuong/:id",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{API_PREFIX01}}/BangLuong",
+							"host": [
+								"{{API_PREFIX01}}"
+							],
+							"path": [
+								"BangLuong"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "api/BangLuong",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{API_PREFIX01}}/BangLuong",
+							"host": [
+								"{{API_PREFIX01}}"
+							],
+							"path": [
+								"BangLuong"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "api/BangLuong/:id",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{API_PREFIX01}}/BangLuong",
+							"host": [
+								"{{API_PREFIX01}}"
+							],
+							"path": [
+								"BangLuong"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "ChiTietHoaDon",
+			"item": [
+				{
+					"name": "api/ChiTietHoaDon",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/ChiTietHoaDon",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"ChiTietHoaDon"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "api/ChiTietHoaDon/:id",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{API_PREFIX01}}/ChiTietHoaDon/:id",
+							"host": [
+								"{{API_PREFIX01}}"
+							],
+							"path": [
+								"ChiTietHoaDon",
+								":id"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "api/ChiTietHoaDon",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{API_PREFIX01}}/ChiTietHoaDon",
+							"host": [
+								"{{API_PREFIX01}}"
+							],
+							"path": [
+								"ChiTietHoaDon"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "api/ChiTietHoaDon/:id",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{API_PREFIX01}}/ChiTietHoaDon/:id",
+							"host": [
+								"{{API_PREFIX01}}"
+							],
+							"path": [
+								"ChiTietHoaDon",
+								":id"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "ChamCong",
+			"item": [
+				{
+					"name": "api/ChamCong",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/ChamCong",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"ChamCong"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "api/ChamCong/:id",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{API_PREFIX01}}/ChamCong/:id",
+							"host": [
+								"{{API_PREFIX01}}"
+							],
+							"path": [
+								"ChamCong",
+								":id"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "api/ChamCong",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{API_PREFIX01}}/ChamCong",
+							"host": [
+								"{{API_PREFIX01}}"
+							],
+							"path": [
+								"ChamCong"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "api/ChamCong/:id",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{API_PREFIX01}}/ChamCong/:id",
+							"host": [
+								"{{API_PREFIX01}}"
+							],
+							"path": [
+								"ChamCong",
+								":id"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "ChiTietNhapHang",
+			"item": [
+				{
+					"name": "api/ChiTietNhapHang",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/ChiTietNhapHang",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"ChiTietNhapHang"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "api/ChiTietNhapHang/:id",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "{{API_PREFIX01}}/ChiTietNhapHang/:id",
+							"host": [
+								"{{API_PREFIX01}}"
+							],
+							"path": [
+								"ChiTietNhapHang",
+								":id"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "api/ChiTietNhapHang",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{API_PREFIX01}}/ChiTietNhapHang",
+							"host": [
+								"{{API_PREFIX01}}"
+							],
+							"path": [
+								"ChiTietNhapHang"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "api/ChiTietNhapHang/:id",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{API_PREFIX01}}/ChiTietNhapHang/:id",
+							"host": [
+								"{{API_PREFIX01}}"
+							],
+							"path": [
+								"ChiTietNhapHang",
+								":id"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "DanhMucDichVu",
+			"item": [
+				{
+					"name": "GET all categories",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/DanhMucDichVu"
+					}
+				},
+				{
+					"name": "POST create category",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/DanhMucDichVu"
+					}
+				},
+				{
+					"name": "PUT update category",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/DanhMucDichVu/:id"
+					}
+				},
+				{
+					"name": "DELETE category",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/DanhMucDichVu/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "DanhMucSanPham",
+			"item": [
+				{
+					"name": "GET all product categories",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/DanhMucSanPham"
+					}
+				},
+				{
+					"name": "POST create product category",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/DanhMucSanPham"
+					}
+				},
+				{
+					"name": "PUT update product category",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/DanhMucSanPham/:id"
+					}
+				},
+				{
+					"name": "DELETE product category",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/DanhMucSanPham/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "DichVu",
+			"item": [
+				{
+					"name": "GET all services",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/DichVu"
+					}
+				},
+				{
+					"name": "POST create service",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/DichVu"
+					}
+				},
+				{
+					"name": "PUT update service",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/DichVu/:id"
+					}
+				},
+				{
+					"name": "DELETE service",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/DichVu/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "GiamTru",
+			"item": [
+				{
+					"name": "GET all discounts",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/GiamTru"
+					}
+				},
+				{
+					"name": "POST create discount",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/GiamTru"
+					}
+				},
+				{
+					"name": "PUT update discount",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/GiamTru/:id"
+					}
+				},
+				{
+					"name": "DELETE discount",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/GiamTru/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "Giuong",
+			"item": [
+				{
+					"name": "GET all beds",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/Giuong"
+					}
+				},
+				{
+					"name": "POST create bed",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/Giuong"
+					}
+				},
+				{
+					"name": "PUT update bed",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/Giuong/:id"
+					}
+				},
+				{
+					"name": "DELETE bed",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/Giuong/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "HoaDon",
+			"item": [
+				{
+					"name": "GET all invoices",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/HoaDon"
+					}
+				},
+				{
+					"name": "POST create invoice",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/HoaDon"
+					}
+				},
+				{
+					"name": "PUT update invoice",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/HoaDon/:id"
+					}
+				},
+				{
+					"name": "DELETE invoice",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/HoaDon/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "HoaHong",
+			"item": [
+				{
+					"name": "GET all commissions",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/HoaHong"
+					}
+				},
+				{
+					"name": "POST create commission",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/HoaHong"
+					}
+				},
+				{
+					"name": "PUT update commission",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/HoaHong/:id"
+					}
+				},
+				{
+					"name": "DELETE commission",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/HoaHong/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "KhachHang",
+			"item": [
+				{
+					"name": "GET all customers",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/KhachHang"
+					}
+				},
+				{
+					"name": "POST create customer",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/KhachHang"
+					}
+				},
+				{
+					"name": "PUT update customer",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/KhachHang/:id"
+					}
+				},
+				{
+					"name": "DELETE customer",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/KhachHang/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "KhuyenMai",
+			"item": [
+				{
+					"name": "GET all promotions",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/KhuyenMai"
+					}
+				},
+				{
+					"name": "POST create promotion",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/KhuyenMai"
+					}
+				},
+				{
+					"name": "PUT update promotion",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/KhuyenMai/:id"
+					}
+				},
+				{
+					"name": "DELETE promotion",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/KhuyenMai/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "KiemKho",
+			"item": [
+				{
+					"name": "GET all inventory checks",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/KiemKho"
+					}
+				},
+				{
+					"name": "POST create inventory check",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/KiemKho"
+					}
+				},
+				{
+					"name": "PUT update inventory check",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/KiemKho/:id"
+					}
+				},
+				{
+					"name": "DELETE inventory check",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/KiemKho/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "LichHen",
+			"item": [
+				{
+					"name": "GET all appointments",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/LichHen"
+					}
+				},
+				{
+					"name": "POST create appointment",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/LichHen"
+					}
+				},
+				{
+					"name": "PUT update appointment",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/LichHen/:id"
+					}
+				},
+				{
+					"name": "DELETE appointment",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/LichHen/:id"
+					}
+				}
+			]
+		},
+		
+		{
+			"name": "LoaiHinhThucHien",
+			"item": [
+				{
+					"name": "GET all types",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/LoaiHinhThucHien"
+					}
+				},
+				{
+					"name": "POST create type",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/LoaiHinhThucHien"
+					}
+				},
+				{
+					"name": "PUT update type",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/LoaiHinhThucHien/:id"
+					}
+				},
+				{
+					"name": "DELETE type",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/LoaiHinhThucHien/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "LoaiHoaHong",
+			"item": [
+				{
+					"name": "GET all commission types",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/LoaiHoaHong"
+					}
+				},
+				{
+					"name": "POST create commission type",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/LoaiHoaHong"
+					}
+				},
+				{
+					"name": "PUT update commission type",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/LoaiHoaHong/:id"
+					}
+				},
+				{
+					"name": "DELETE commission type",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/LoaiHoaHong/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "LoaiThuong",
+			"item": [
+				{
+					"name": "GET all reward types",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/LoaiThuong"
+					}
+				},
+				{
+					"name": "POST create reward type",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/LoaiThuong"
+					}
+				},
+				{
+					"name": "PUT update reward type",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/LoaiThuong/:id"
+					}
+				},
+				{
+					"name": "DELETE reward type",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/LoaiThuong/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "LoaiTinTuc",
+			"item": [
+				{
+					"name": "GET all news categories",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/LoaiTinTuc"
+					}
+				},
+				{
+					"name": "POST create news category",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/LoaiTinTuc"
+					}
+				},
+				{
+					"name": "PUT update news category",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/LoaiTinTuc/:id"
+					}
+				},
+				{
+					"name": "DELETE news category",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/LoaiTinTuc/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "MucHangKhachHang",
+			"item": [
+				{
+					"name": "GET all customer tiers",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/MucHangKhachHang"
+					}
+				},
+				{
+					"name": "POST create customer tier",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/MucHangKhachHang"
+					}
+				},
+				{
+					"name": "PUT update customer tier",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/MucHangKhachHang/:id"
+					}
+				},
+				{
+					"name": "DELETE customer tier",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/MucHangKhachHang/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "NhaCungCap",
+			"item": [
+				{
+					"name": "GET all suppliers",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/NhaCungCap"
+					}
+				},
+				{
+					"name": "POST create supplier",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/NhaCungCap"
+					}
+				},
+				{
+					"name": "PUT update supplier",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/NhaCungCap/:id"
+					}
+				},
+				{
+					"name": "DELETE supplier",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/NhaCungCap/:id"
+					}
+				}
+			]
+		},{
+			"name": "NhanVien",
+			"item": [
+				{
+					"name": "GET all employees",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/NhanVien"
+					}
+				},
+				{
+					"name": "POST create employee",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/NhanVien"
+					}
+				},
+				{
+					"name": "PUT update employee",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/NhanVien/:id"
+					}
+				},
+				{
+					"name": "DELETE employee",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/NhanVien/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "NhapHang",
+			"item": [
+				{
+					"name": "GET all import orders",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/NhapHang"
+					}
+				},
+				{
+					"name": "POST create import order",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/NhapHang"
+					}
+				},
+				{
+					"name": "PUT update import order",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/NhapHang/:id"
+					}
+				},
+				{
+					"name": "DELETE import order",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/NhapHang/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "Phong",
+			"item": [
+				{
+					"name": "GET all rooms",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/Phong"
+					}
+				},
+				{
+					"name": "POST create room",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/Phong"
+					}
+				},
+				{
+					"name": "PUT update room",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/Phong/:id"
+					}
+				},
+				{
+					"name": "DELETE room",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/Phong/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "PhuCap",
+			"item": [
+				{
+					"name": "GET all allowances",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/PhuCap"
+					}
+				},
+				{
+					"name": "POST create allowance",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/PhuCap"
+					}
+				},
+				{
+					"name": "PUT update allowance",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/PhuCap/:id"
+					}
+				},
+				{
+					"name": "DELETE allowance",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/PhuCap/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "SanPham",
+			"item": [
+				{
+					"name": "GET all products",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/SanPham"
+					}
+				},
+				{
+					"name": "POST create product",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/SanPham"
+					}
+				}
+			]
+		},
+		{
+			"name": "Thuong",
+			"item": [
+				{
+					"name": "GET all bonuses",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/Thuong"
+					}
+				},
+				{
+					"name": "POST create bonus",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/Thuong",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"employeeId\": 1,\n  \"amount\": 500000,\n  \"reason\": \"Hoàn thành xuất sắc công việc\",\n  \"date\": \"2024-03-23\"\n}"
+						}
+					}
+				},
+				{
+					"name": "PUT update bonus",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/Thuong/:id"
+					}
+				},
+				{
+					"name": "DELETE bonus",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/Thuong/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "ChiNhanh",
+			"item": [
+				{
+					"name": "GET all branches",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/ChiNhanh"
+					}
+				},
+				{
+					"name": "POST create branch",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/ChiNhanh",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"TenChiNhanh\": \"Chi nhánh Hà Nội\",\n  \"SDT\": \"0987654321\",\n  \"Email\": \"hanoi@spatriieu.com\",\n  \"DiaChi\": \"123 Đường ABC, Quận XYZ, Hà Nội\",\n  \"KhuVuc\": \"Miền Bắc\",\n  \"PhuongXa\": \"Phường DEF\",\n  \"MuiGio\": \"UTC+7\",\n  \"NgayLamViec\": \"Thứ 2 - Thứ 7\"\n}"
+						}
+					}
+				},
+				{
+					"name": "PUT update branch",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/ChiNhanh/:id"
+					}
+				},
+				{
+					"name": "DELETE branch",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/ChiNhanh/:id"
+					}
+				}
+			]
+		},
+		{
+			"name": "NguoiDung",
+			"item": [
+				{
+					"name": "GET all users",
+					"request": {
+						"method": "GET",
+						"url": "{{API_PREFIX01}}/NguoiDung"
+					}
+				},
+				{
+					"name": "POST create user",
+					"request": {
+						"method": "POST",
+						"url": "{{API_PREFIX01}}/NguoiDung",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"HoTen\": \"Nguyễn Văn A\",\n  \"SDT\": \"0912345678\",\n  \"Email\": \"nguyenvana@spatriieu.com\",\n  \"DiaChi\": \"456 Đường XYZ, Quận ABC, TP.HCM\",\n  \"VaiTro\": \"Nhân viên\",\n  \"TrangThai\": \"Hoạt động\",\n  \"NgaySinh\": \"1990-01-01\",\n  \"GioiTinh\": \"Nam\"\n}"
+						}
+					}
+				},
+				{
+					"name": "PUT update user",
+					"request": {
+						"method": "PUT",
+						"url": "{{API_PREFIX01}}/NguoiDung/:id"
+					}
+				},
+				{
+					"name": "DELETE user",
+					"request": {
+						"method": "DELETE",
+						"url": "{{API_PREFIX01}}/NguoiDung/:id"
+					}
+				}
+			]
+		}
+		
+	]
+}

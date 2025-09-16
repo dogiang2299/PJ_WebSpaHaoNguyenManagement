@@ -1,0 +1,1731 @@
+@font-face {
+    font-family: 'VNI-AVO';
+    src: url('/UTM Avo.ttf') format('truetype');
+}
+:root {
+    --primary-color: #A1804D;
+    /* mặc định: màu vàng (Tailwind yellow-400) */
+    --primary-text: #000000;
+    --primary-bg: #ffffff;
+}
+.calender-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.top-right-calender{
+    display: flex;
+    gap: 15px;
+}
+.calendar-container .top-right-calender .p-dropdown{
+  width: 200px !important;
+}
+.calendar-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+   position: relative;
+  padding:10px 50px !important;
+}
+.cashier-layout {
+    background-color: #FFFFFF;
+    /* Màu nền riêng cho admin */
+    height: 100%;
+    /* Đảm bảo trang full màn hình */
+    padding: 0;
+    margin: 0;
+    font-family: 'VNI-AVO';
+}
+
+.cashier-layout.p-menubar {
+    display: flex;
+    gap: 10px;
+    border: none;
+    border-radius: 0;
+    background-color: var(--primary-color);
+    padding: 0 50px;
+}
+
+.cashier-layout.p-menubar .p-menuitem {
+    display: flex;
+    justify-content: center;
+}
+
+.cashier-layout.p-menubar .p-menuitem-text {
+    color: white;
+}
+
+.cashier-layout.p-menubar .p-menuitem-icon {
+    color: white;
+}
+
+.cashier-layout.color_button {
+    background-color: white;
+    color: var(--primary-color);
+    border: var(--primary-color);
+    height: 50px;
+    width: 50px;
+
+}
+
+.cashier-layout.p-menuitem-content a.p-menuitem-link {
+    padding: 12px 18px;
+}
+
+.sibarAdmin .p-menubar {
+    background-color: white !important;
+    margin-top: 4px;
+}
+
+.sibarAdmin .p-menubar .p-menuitem-text,
+span.p-menuitem-text {
+    color: var(--primary-color);
+    font-size: 14px;
+}
+
+.sibarAdmin .p-menubar .p-menuitem-icon {
+    color: var(--primary-color);
+}
+
+.admin_menu {
+    padding: 0 50px;
+    justify-content: space-between;
+}
+
+.admin_menu svg.p-icon.p-submenu-icon {
+    color: var(--primary-color) !important;
+}
+
+.admin_menu.p-menubar li.p-menuitem:hover a:hover {
+    opacity: 0.9;
+    background-color: #D9C6A5;
+    /* Đổi màu nền */
+}
+
+/* .management{
+    color: var(--primary-bg);
+
+} */
+button.management.p-button.p-component {
+    background-color: var(--primary-bg);
+    color: var(--primary-color);
+}
+
+button.management.p-button.p-component span {
+    font-weight: bold;
+}
+
+.CashierBill {
+    display: flex;
+    gap: 20px;
+    height: 100vh;
+    padding: 10px 50px;
+}
+
+.cashierLeft {
+    width: 40%;
+}
+
+.cashierRight {
+    width: calc(100% - 40%);
+}
+
+.billSearch {
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.billSearch input.p-inputtext.p-component {
+    border: none;
+    width: 450px;
+    outline: none;
+}
+
+span.p-inputgroup-addon {
+    background-color: var(--primary-bg);
+    border: 0px;
+}
+
+.pi.pi-search {
+    color: var(--primary-color);
+}
+
+.scroll {
+    height: 480px;
+    overflow-y: auto;
+}
+
+.wrLeftTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.leftTopLeft {
+    display: flex;
+    white-space: nowrap;
+}
+
+.leftTopLeft h2,
+h3 {
+    margin: 0;
+}
+
+.leftTopLeft button.return.p-button.p-component.p-button-icon-only {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+.leftTopLeft {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.leftTopLeft input.p-inputtext.p-component {
+    border: none;
+    width: 450px;
+    outline: none;
+}
+
+button.groupSearchCate {
+    background-color: var(--primary-bg);
+    color: var(--primary-color);
+
+}
+
+.p-inputgroup {
+    border: 1px solid #CECECE;
+    border-radius: 5px;
+}
+
+span.p-inputgroup-addon {
+    background-color: var(--primary-bg);
+    border: 0px;
+}
+
+.pi.pi-search {
+    color: var(--primary-color);
+}
+
+.wrLeftMiddle ul {
+    display: flex
+}
+
+.wrLeftMiddle ul li {
+    list-style: none;
+    padding: 9px 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.wrLeftBottom {
+    background-color: var(--primary-bg);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    min-height: 800px;
+    overflow-y: auto;
+    max-height: 850px;
+    flex: 1;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+button.downEx {
+    background: var(--primary-bg);
+    padding: 0;
+    color: #3E464F;
+}
+
+.searchInventoryProduct,
+.dropdown-customer {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.billSearch .leftTopLeft ul {
+    position: absolute;
+    top: 20%;
+    left: 4%;
+    width: 472px;
+    border-radius: 5px;
+    max-height: 300px;
+    overflow-y: auto;
+    background-color: white;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+}
+
+
+.inf {
+    display: flex;
+    padding: 10px;
+}
+
+.infLeft {
+    margin-right: 10px;
+}
+
+.infRight {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.infRight1 {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.searchInventoryProduct .infRight2,
+.searchInventoryProduct .infRight3 {
+    font-size: 12px;
+    display: flex;
+    gap: 20px;
+    color: gray;
+}
+
+.billGroupSerPro .ServiceBill,
+.billGroupSerPro .ProductBill {
+    margin-top: 15px;
+}
+
+.ServiceBill ul li,
+.ProductBill ul li {
+    list-style: none;
+    flex: 0 0 calc(49% - 5px);
+    box-sizing: border-box;
+}
+
+.ServiceBill ul,
+.ProductBill ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.ServiceBill ul li .infRight2,
+.ProductBill ul li .infRight2 {
+    font-size: 12px;
+    display: flex;
+    flex-direction: column;
+    color: gray;
+    gap: 5px !important;
+}
+
+.inforBill {
+    display: flex;
+    gap: 10px;
+}
+
+.cashierRTop {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+.billByEmployee{
+    padding: 0 10px ;
+}
+.inforBill .p-dropdown,
+.billByEmployee .p-dropdown {
+    background: #fff;
+    border: 0px !important;
+    transition: background-color .2s, color .2s, border-color .2s, box-shadow .2s;
+    border-radius: 6px;
+}
+
+.p-inputgroup .dropdown-customer ul li {
+    display: flex;
+    flex-direction: column;
+}
+
+.cashierRBottom .nodisplay {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cashierRight {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    /* hoặc 100vh nếu là toàn màn */
+    justify-content: space-between;
+}
+
+.cashierRBottom {
+    flex: 1;
+}
+
+.buttonInvoice {
+    padding: 10px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    /* không cần bottom: 0 nếu dùng flex */
+}
+
+.nodisplay {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.itemBill {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 6px;
+    display: flex;
+    border-bottom: 1px solid #ccc;
+    padding: 18px;
+    gap: 12px;
+}
+
+ .itemOrder .byNameRight {
+    display: flex;
+    gap: 30px;
+}
+.orderByName{
+    display: flex;
+    gap: 30px;
+}
+.itemAction {
+    flex-shrink: 0;
+}
+
+.itemOrder {
+    flex: 1;
+}
+
+.orderByName {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.byNameLeft {
+    display: flex;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.byNameRight {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.quantityGroup {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+.headerLeft{
+    align-items: center;
+    display: flex;
+    gap: 15px;
+}
+.headerFormAddTime {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.bodyAddtime {
+    display: flex;
+    flex-direction: column;
+}
+
+.bodyAddtime .itemBills {
+    display: flex;
+    gap: 6px;
+}
+
+.toggleAddEmpVisibility {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+
+    background-color: white;
+    position: absolute;
+    left: 20%;
+    top: 20%;
+}
+
+.bodyAddtime {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.display {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.overlayss {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    /* Làm mờ nền */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1002;
+}
+
+.calendar-container {
+    padding: 20px;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.calendar-grid {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ccc;
+}
+
+.calendar-header {
+    display: flex;
+}
+
+.time-col-header {
+    width: 60px;
+    background-color: #f5f5f5;
+}
+
+.day-header {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+    background-color: #f0f0f0;
+    border-left: 1px solid #ddd;
+}
+
+.calendar-body {
+    display: flex;
+    height: 1440px;
+    /* 24h * 60px */
+    position: relative;
+}
+
+.time-column {
+    width: 60px;
+    border-right: 1px solid #ccc;
+    background-color: #fafafa;
+}
+
+.time-cell {
+    height: 60px;
+    padding: 2px 4px;
+    font-size: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.day-column {
+    flex: 1;
+    border-left: 1px solid #ccc;
+    position: relative;
+}
+
+.day-body {
+    position: relative;
+    height: 100%;
+}
+
+.day-cell {
+    height: 60px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+.event-block {
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.btn-actions {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.paidTop {
+    display: flex;
+    padding: 0 20px;
+    justify-content: space-between;
+}
+
+.title_products {
+    display: flex;
+}
+
+.whenPaid {
+    right: 0; /* Đặt nó sát bên phải */
+    padding: 15px;
+    width: 1200px;
+    overflow-y: scroll;
+    top: 0;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    height: 100%;
+    position: absolute;
+    background-color: white;
+
+}
+body.no-scroll {
+    overflow: hidden;
+}
+
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    /* Làm mờ nền */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.paidBottom {
+    display: flex;
+    width: 100%;
+}
+
+.BottomLeft {
+    border-right: 1px dashed #CECECE;
+    width: 50%;
+    padding: 0 20px;
+}
+
+.BottomRight {
+    width: calc(100% - 50%);
+    display: flex;
+    gap:15px;
+    padding: 0 20px;
+    flex-direction: column;
+}
+
+.title_products {
+    flex: inherit;
+    background-color: color-mix(in srgb, var(--kv-primary), #ffffff 90%);
+    color: var(--kv-primary);
+    margin-bottom: 0;
+    padding: 0.8rem 0.2rem;
+    border-radius: 12px;
+}
+
+/* custom-table.css */
+.paidBottom .p-datatable .p-datatable-thead>tr>th {
+  background-color: #f4ede4 !important; /* nền siêu nhã nhặn */
+  color: #7A5C32 !important;             /* chữ nâu đậm, dễ đọc */
+    font-weight: 600;
+    text-align: center;
+    padding: 12px;
+    border: none;
+}
+
+/* Bo góc trái phải đầu bảng */
+.paidBottom .p-datatable .p-datatable-thead>tr>th:first-child {
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+.p-datatable .p-datatable-thead>tr>th:last-child {
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+.rightOne {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.rightThree {
+    display: flex;
+    gap: 10px;
+    padding: 10px 0;
+}
+
+.payment-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+  }
+  .summary-row.giamgia,
+  .summary-row.cantrakhach{
+    white-space: nowrap;
+    display: flex;
+    justify-content: space-between;
+  }
+  .summary-row.giamgia input.p-inputtext.p-component,
+  .summary-row.cantrakhach input.p-inputtext.p-component,
+  .summary-row.madonhang input.p-inputtext.p-component{
+    width: 295.32px !important;
+  }
+  .summary-row.madonhang{
+    display: flex;
+    border:0px;
+    gap:30px;
+    align-items: center;
+  }
+  .summary-row.madonhang .p-dropdown{
+    height: 44.55px;
+  }
+  span.p-calendar {
+    display: flex;
+    align-items: center;
+  }
+  .summary-row.madonhang input.p-inputtext.p-component{
+    width: 100%;
+  }
+  .rightOne .p-dropdown.p-component.p-inputwrapper.p-inputwrapper-filled{
+    height: 44.55px;
+  }
+  .summary-row.madonhang {
+    min-width: 198.04px;
+    height: 44.55px;
+  }
+  .summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .summary-row:last-child {
+    border-bottom: none;
+  }
+  
+  .label {
+    color: #000;
+  }
+  
+  .value {
+    color: #000;
+    font-weight: 600;
+  }
+  
+  .bold {
+    font-weight: bold;
+  }
+  
+  .green {
+    color: #1aaa55;
+  }
+  
+  .highlight {
+    margin-top: 8px;
+    margin-bottom: 4px;
+  }
+  
+  .payment-methods {
+    display: flex;
+    gap: 16px;
+    margin-top: 12px;
+    font-size: 15px;
+    align-items: center;
+  }
+  .card{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .rightFive{
+    display: flex;
+    border: none;
+  }
+  .rightFive input.p-inputtext.p-component{
+    border: none;
+  }
+  .rightFour{
+    display: flex;
+    justify-content: space-between;
+  }
+  .rightFive input.p-inputtext.p-component:hover{
+    outline: none;
+  }
+  .buttonPay button{
+    background-color: var(--primary-color);
+    color: var(--primary-bg);
+    width: 100%;
+    padding: 10px;
+  }
+  .summary-row.block{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 10px;
+  }
+  .information_supply{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  .information_supply label{
+    color: #3E464F;
+  }
+  .formAddCustomer{
+    position: absolute;
+    background-color: white;
+    margin: auto;
+    height: 500px;
+    width: 70%;
+    border-radius: 15px;
+    padding: 20px;
+    overflow-y: scroll;
+    left: 50;
+    right: 50;
+    top:10%;
+  }
+  .overlays {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Làm mờ nền */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1001;
+  }
+  .form,
+.panelGhiChu,
+.buttonCustomer {
+  width: 100%;
+}
+.panelGhiChu,
+.buttonCustomer {
+  padding: 20px;
+}
+/* Form chứa 2 cột ngang */
+.form form.formInfors {
+  display: flex !important;
+  gap: 20px;
+  width: 100%;
+}
+
+/* Hai khối thông tin nằm ngang và chia đều */
+.form_parameter,
+.form_desc {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+.form_desc{
+    display: flex !important;
+    width: 100% !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    padding: 20px !important;
+}
+.columnn{
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+}
+/* Optional: để label và input đẹp hơn */
+.pro {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.cashierRight textarea {
+  width: 100% !important;
+  min-height: 80px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: vertical;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+/* Button nhóm */
+.buttonCustomer {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start;
+}
+
+/* Tùy chỉnh nút màu xám */
+.buttonCustomer .grayyButton {
+  background-color: #ccc;
+  color: #000;
+}
+.cashierRight .infor_text{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.p-dialog{
+    width: 70% !important;
+}
+.p-fluid .pro textarea{
+    width: 100% !important;
+}
+.text-red {
+  color: red;
+}
+.text-green {
+  color: green;
+}
+.card .p-datatable .p-datatable-tbody > tr > td{
+   padding: 1rem !important;
+  white-space: normal;         /* Cho phép xuống dòng */
+  /* text-indent: -1.1em;         Lùi dòng đầu */
+  padding-left: 2em; 
+}
+.tab-item {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 16px;
+  background-color: transparent;
+  cursor: pointer;
+  /* transition: background 0.3s; */
+}
+
+.tab-active {
+  background-color: #f0f0f0;
+  font-weight: bold;
+}
+
+.tab-bar {
+  display: flex;
+  padding: 5px;
+  background: #f1f1f1;
+  border-bottom: 1px solid #ccc;
+}
+
+.tab-item {
+  padding: 6px 12px;
+  background: white;
+  border: 1px solid #ccc;
+  margin-right: 4px;
+  cursor: pointer;
+  position: relative;
+  border-radius: 4px 4px 0 0;
+}
+
+.tab-item.active {
+  background: #dfefff;
+  font-weight: bold;
+}
+
+.tab-item .close-btn {
+  margin-left: 8px;
+  color: red;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* src/components/AppointmentTable/AppointmentTable.css */
+
+.appointment-table-container {
+    padding: 20px;
+    background-color: #f0f2f5; /* Màu nền giống ảnh */
+    min-height: 100vh; /* Đảm bảo chiều cao tối thiểu */
+    box-sizing: border-box; /* Bao gồm padding trong chiều rộng/cao */
+}
+
+/* Container chính của bảng */
+.appointment-table-container .p-datatable {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    overflow: hidden; /* Đảm bảo border-radius hoạt động với table */
+}
+
+/* Header trên cùng (Danh sách, Thêm lịch) */
+.appointment-table-container .appointment-header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.appointment-table-container .appointment-header-top .p-button {
+    padding: 10px 15px;
+    font-size: 14px;
+    border-radius: 5px;
+}
+
+.appointment-table-container .appointment-header-top .p-button-secondary {
+    background-color: #f8f9fa;
+    color: #333;
+    border: 1px solid #ccc;
+}
+.appointment-table-container .appointment-header-top .p-button-success {
+    background-color: #A1804D;
+    color: white;
+    border: none;
+}
+
+/* Header của DataTable (chứa tìm kiếm, ngày, bộ lọc trạng thái) */
+.appointment-table-container .p-datatable-header {
+    background-color: #f8f8f8;
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.appointment-table-container .appointment-table-header-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Nhóm tìm kiếm và chọn ngày */
+.appointment-table-container .appointment-search-filter {
+    display: flex;
+    flex-wrap: wrap; /* Cho phép xuống dòng trên màn hình nhỏ */
+    gap: 10px;
+    align-items: center;
+}
+
+.appointment-table-container .appointment-search-filter .p-inputtext-sm {
+    flex-grow: 1;
+    min-width: 250px;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+.appointment-table-container .appointment-search-filter .p-button-outlined {
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+.appointment-table-container .appointment-search-filter .date-picker-group {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 3px 5px;
+}
+
+.appointment-table-container .appointment-search-filter .date-picker-group .p-calendar {
+    flex-grow: 1; /* Cho phép calendar mở rộng */
+}
+.appointment-table-container .appointment-search-filter .date-picker-group .p-calendar .p-inputtext {
+    padding: 6px 8px; /* Tùy chỉnh padding cho input của calendar */
+}
+
+
+/* Bộ lọc trạng thái */
+.appointment-table-container .appointment-status-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px; /* Khoảng cách với hàng trên */
+}
+
+.appointment-table-container .status-filter-button {
+    padding: 7px 14px;
+    border-radius: 20px; /* Nút hình bầu dục */
+    font-size: 13px;
+    font-weight: normal;
+    transition: all 0.2s ease-in-out;
+}
+
+.appointment-table-container .status-filter-button.p-button-primary {
+    background-color: #A1804D; /* Màu xanh Primary */
+    color: white;
+    border-color: #A1804D;
+}
+
+.appointment-table-container .status-filter-button.p-button-secondary.p-button-outlined {
+    background-color: transparent;
+    color: #6c757d;
+    border-color: #6c757d;
+}
+
+.appointment-table-container .status-filter-button.p-button-secondary.p-button-outlined:hover {
+    background-color: #f2f2f2;
+    color: #495057;
+}
+
+/* Thân bảng */
+.appointment-table-container .p-datatable-tbody > tr > td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    color: #333;
+    font-size: 14px;
+}
+
+/* Header cột */
+.appointment-table-container .p-datatable-thead > tr > th {
+    background-color: #f8f8f8;
+    color: #555;
+    font-weight: bold;
+    padding: 12px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Trạng thái Tag (badge) */
+.appointment-table-container .p-tag {
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Nút hành động (Sửa, Xóa) */
+.appointment-table-container .action-buttons .p-button {
+    width: 30px;
+    height: 30px;
+    font-size: 16px;
+    margin: 0 3px;
+}
+
+.appointment-table-container .action-buttons .p-button-text.p-button-plain {
+    background: none;
+    border: none;
+    color: #6c757d;
+}
+
+.appointment-table-container .action-buttons .p-button-text.p-button-plain:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.appointment-table-container .action-buttons .p-button-danger {
+    color: #dc3545; /* Màu đỏ cho xóa */
+}
+.appointment-table-container .action-buttons .p-button-danger:hover {
+    color: #bd2130;
+}
+
+/* Footer của DataTable (Tổng số, Xuất file) */
+.appointment-table-container .p-datatable-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-top: 1px solid #eee;
+    background-color: #f8f8f8;
+    font-size: 14px;
+    color: #555;
+}
+
+.appointment-table-container .p-datatable-footer .p-button-success {
+    background-color: #7A5C32;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 14px;
+    border-radius: 5px;
+}
+
+/* Loading Spinner */
+.appointment-table-container .loading-spinner-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px; /* Đảm bảo đủ không gian */
+    color: #6c757d;
+    font-size: 16px;
+}
+
+/* OverlayPanel cho chi tiết dịch vụ */
+.appointment-table-container .service-details-overlay {
+    padding: 10px;
+    max-width: 300px;
+}
+.appointment-table-container .service-details-overlay h4 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #333;
+}
+.appointment-table-container .service-details-overlay .service-detail-item {
+    margin-bottom: 8px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed #eee;
+}
+.appointment-table-container .service-details-overlay .service-detail-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+.appointment-table-container .service-details-overlay .service-detail-item strong {
+    color: #A1804D;
+}
+.appointment-table-container .service-details-overlay .service-detail-item small {
+    color: #6c757d;
+    display: block; /* Mỗi dòng thông tin chi tiết trên 1 dòng mới */
+}
+
+
+/* Responsive adjustments */
+@media screen and (max-width: 960px) {
+    .appointment-table-container .appointment-search-filter {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .appointment-table-container .appointment-search-filter .p-inputtext-sm {
+        width: 100%;
+    }
+    .appointment-table-container .date-picker-group {
+        width: 100%;
+        justify-content: space-between;
+    }
+    .appointment-table-container .appointment-status-filters {
+        justify-content: center;
+    }
+    /* PrimeReact DataTable built-in responsive behavior */
+    .appointment-table-container .p-datatable-responsive-demo .p-datatable-thead > tr > th,
+    .appointment-table-container .p-datatable-responsive-demo .p-datatable-tbody > tr > td {
+        white-space: nowrap;
+    }
+}
+/* src/components/AppointmentTable/AppointmentTable.css */
+
+.appointment-table-container .p-datatable .p-tag {
+    background-color: #f8f8f8; /* Nền xám nhạt để tạo sự phân biệt nhẹ */
+    color: #333;             /* Màu chữ mặc định (đen xám) */
+    border: 1px solid #e0e0e0; /* Border mặc định nhạt */
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: 500; /* Có thể làm chữ hơi đậm một chút */
+    white-space: nowrap; /* Đảm bảo không xuống dòng */
+    transition: all 0.2s ease-in-out; /* Thêm hiệu ứng chuyển màu mượt mà */
+}
+
+/* Trạng thái "Chờ xác nhận" */
+.appointment-table-container .p-datatable .p-tag[value="Chờ xác nhận"] {
+    background-color: #FCF4EB; /* Nền nhạt hơn của màu chính */
+    color: #A1804D;            /* Màu chữ chính theo yêu cầu */
+    border-color: #A1804D;
+}
+
+/* Trạng thái "Đã hủy" */
+.appointment-table-container .p-datatable .p-tag[value="Đã hủy"] {
+    background-color: #EEE9E4; /* Nền nhạt hơn của màu chính */
+    color: #7A5C32;            /* Màu chữ chính theo yêu cầu */
+    border-color: #7A5C32;
+}
+
+/* Các trạng thái còn lại (gợi ý tone màu đất/ấm) */
+
+/* Trạng thái "Đã hoàn thành" (Success - xanh lá cây ấm/oliu) */
+.appointment-table-container .p-datatable .p-tag[value="Đã hoàn thành"] {
+    background-color: #E6F3E6; /* Nền nhạt */
+    color: #558B2F; /* Màu xanh lá ô liu đậm */
+    border-color: #558B2F;
+}
+
+/* Trạng thái "Đang sử dụng" (Info - xanh xám/blue-grey) */
+.appointment-table-container .p-datatable .p-tag[value="Đang sử dụng"] {
+    background-color: #EAF4F6; /* Nền nhạt */
+    color: #4A6C7C; /* Màu xanh xám đậm */
+    border-color: #4A6C7C;
+}
+
+/* Trạng thái "Chưa tới" (Warning/Danger - đỏ nâu/cam cháy) */
+.appointment-table-container .p-datatable .p-tag[value="Chưa tới"] {
+    background-color: #F8ECE7; /* Nền nhạt */
+    color: #B25A3C; /* Màu đỏ nâu/cam cháy */
+    border-color: #B25A3C;
+}
+
+/* Trạng thái "Chưa thanh toán" (ví dụ: màu vàng nâu) */
+.appointment-table-container .p-datatable .p-tag[value="Chưa thanh toán"] {
+    background-color: #FFF8E6; /* Nền nhạt */
+    color: #C08000; /* Màu vàng nâu đậm */
+    border-color: #C08000;
+}
+
+/* Trạng thái "Đã thanh toán" (ví dụ: màu xanh lá cây hơi xám) */
+.appointment-table-container .p-datatable .p-tag[value="Đã thanh toán"] {
+    background-color: #EEF8F0; /* Nền nhạt */
+    color: #5C8A6F; /* Màu xanh lá cây xám */
+    border-color: #5C8A6F;
+}
+.date-picker-group span.p-button-label.p-c, span.p-button-icon.p-c.pi.pi-angle-left,
+.date-picker-group span.p-button-icon.p-c.pi.pi-angle-right{
+    color: white;
+}
+.appointment-table-container .p-datepicker-trigger.p-button.p-component.p-button-icon-only{
+    padding: 6px !important;
+}
+.appointment-table-container .p-button-text.p-button-sm.p-button.p-component.p-button-icon-only{
+    padding: 6px !important;
+}
+/* src/components/AppointmentTable/AppointmentTable.css */
+
+/* ... Các CSS đã có (containers, datatable, loading-overlay, tag statuses) ... */
+
+/* --- BẮT ĐẦU CSS CHO OVERLAYPANEL (CHI TIẾT DỊCH VỤ) --- */
+
+/* Style tổng thể cho OverlayPanel */
+.p-overlaypanel {
+    /* Đảm bảo panel không quá rộng, tùy theo nội dung */
+    max-width: 350px; 
+    /* Thêm shadow nhẹ để nổi bật */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+    /* Border nhẹ */
+    border: 1px solid #e0e0e0;
+    /* Bo tròn góc nhẹ */
+    border-radius: 8px; 
+    /* Đảm bảo nền trắng */
+    background-color: white; 
+}
+
+/* Container cho nội dung bên trong OverlayPanel */
+.service-details-overlay {
+    padding: 15px; /* Khoảng cách xung quanh nội dung */
+    font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; /* Font chữ đẹp */
+    color: #333; /* Màu chữ chính */
+}
+
+/* Tiêu đề "Chi tiết Dịch vụ" */
+.service-details-overlay h4 {
+    margin-top: 0; /* Bỏ margin trên cùng mặc định */
+    margin-bottom: 15px; /* Khoảng cách với các item bên dưới */
+    font-size: 1.25rem; /* Kích thước chữ lớn hơn */
+    color: #A1804D; /* Một màu xanh lá cây tươi tắn hoặc màu brand của bạn */
+    border-bottom: 1px solid #eee; /* Đường kẻ dưới nhẹ */
+    padding-bottom: 8px; /* Khoảng cách giữa chữ và đường kẻ */
+    font-weight: 600; /* Hơi đậm hơn */
+    text-align: center; /* Căn giữa */
+}
+
+/* Mỗi item dịch vụ cụ thể */
+.service-detail-item {
+    margin-bottom: 15px; /* Khoảng cách giữa các dịch vụ */
+    padding-bottom: 10px; /* Khoảng cách với đường kẻ cuối mỗi item */
+    border-bottom: 1px dashed #f0f0f0; /* Đường kẻ đứt mảnh nhẹ nhàng giữa các item */
+}
+
+/* Loại bỏ border-bottom cho item cuối cùng */
+.service-details-overlay .service-detail-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0; /* Không cần khoảng cách dưới cùng cho item cuối */
+    padding-bottom: 0;
+}
+
+/* Tên dịch vụ (in đậm) */
+.service-detail-item strong {
+    display: block; /* Đảm bảo tên dịch vụ nằm trên một dòng riêng */
+    font-size: 1.05rem; /* Hơi lớn hơn một chút */
+    color: #7A5C32; /* Màu xanh dương hoặc màu nhấn của bạn */
+    margin-bottom: 3px; /* Khoảng cách với dòng thời gian */
+}
+
+/* Thông tin chi tiết nhỏ (Thời gian, Phòng, Giường) */
+.service-detail-item small {
+    display: block; /* Mỗi thông tin trên một dòng riêng */
+    color: #666; /* Màu chữ xám nhẹ nhàng */
+    line-height: 1.4; /* Tăng khoảng cách dòng để dễ đọc */
+    font-size: 0.85rem; /* Kích thước nhỏ hơn */
+}
+
+/* src/components/AppointmentTable/AppointmentTable.css */
+
+/* ... (Các CSS đã có từ trước cho bảng, spinner, toast, v.v.) ... */
+
+/* General Dialog and Form Styling */
+.add-appointment-dialog .p-dialog-header {
+    background-color: #f8f9fa; /* Màu nền header */
+    border-bottom: 1px solid #dee2e6;
+    padding: 1rem 1.5rem;
+}
+
+.add-appointment-dialog .p-dialog-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.add-appointment-dialog .p-dialog-content {
+    padding: 1.5rem; /* Padding cho nội dung form */
+}
+
+.add-appointment-dialog .p-dialog-footer {
+    border-top: 1px solid #dee2e6;
+    padding: 1rem 1.5rem;
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.75rem;
+}
+
+.add-appointment-form-content {
+    padding: 0; /* Đã có padding ở p-dialog-content */
+}
+
+.add-appointment-dialog .field-group {
+    margin-bottom: 1.25rem; /* Khoảng cách giữa các nhóm trường */
+}
+.field-group.drop{
+    display: flex;
+    width: 100%;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+}
+/* Thêm vào file CSS của bạn (ví dụ: trong App.css hoặc một file CSS riêng cho form này) */
+
+.field-group .p-inputtextarea {
+    width: 100%; /* Giãn rộng kịch khung cha */
+    box-sizing: border-box; /* Đảm bảo padding và border không làm tràn width 100% */
+}
+
+/* Nếu bạn muốn người dùng chỉ có thể thay đổi kích thước theo chiều dọc, không phải ngang: */
+.field-group .p-inputtextarea {
+    resize: vertical;
+}
+/* Trong file CSS của bạn */
+
+/* Đảm bảo div chứa từng nhóm trường (ví dụ: client, branch, status, notes) đều chiếm toàn bộ chiều rộng */
+.add-appointment-form-content .field-group {
+    width: 100%;
+    /* margin-bottom: 15px; */ /* Bạn có thể thêm margin dưới để tạo khoảng cách giữa các nhóm trường */
+    box-sizing: border-box; /* Đảm bảo padding và border không làm tràn width 100% */
+}
+
+/* Nếu bạn có các nhóm trường nằm ngang (như Ngày hẹn, Giờ hẹn), hãy đảm bảo nhóm đó cũng full width */
+/* Ví dụ class field-group-inline mà bạn có thể đang dùng cho cặp Ngày hẹn/Giờ hẹn */
+.add-appointment-form-content .field-group-inline {
+    width: 100%;
+    display: flex; /* nếu bạn đang dùng flex để xếp ngang */
+    gap: 20px; /* khoảng cách giữa các trường ngang */
+    margin-bottom: 15px;
+}
+
+/* Và các field-group con trong nhóm ngang đó cũng chiếm đều không gian */
+.add-appointment-form-content .field-group-inline > .field-group {
+    flex: 1;
+    min-width: 0;
+}
+button.p-button-secondary.p-button-text.p-button.p-component{
+    color: white;
+}
+/* Trong file CSS của bạn */
+.add-appointment-form-content {
+    padding: 20px; /* Ví dụ: padding 20px xung quanh toàn bộ nội dung form */
+    /* Hoặc padding: 0 20px; nếu chỉ muốn padding ngang */
+    /* Hoặc có thể bỏ padding nếu bạn muốn các field-group sát lề hoàn toàn */
+}
+span.p-button-icon.p-c.pi.pi-plus, span.p-button-icon.p-c.pi.pi-minus{
+    color: white;
+}
+.field-group.drop > div{
+    flex: 1; 
+    min-width: 0; /* Rất quan trọng! Cho phép nội dung bên trong (như AutoComplete/Dropdown) co lại nếu cần thiết, tránh tràn layout */
+}
+.field-group.drop .p-autocomplete,
+.field-group.drop .p-dropdown {
+    width: 100%; /* Đẩy AutoComplete và Dropdown giãn rộng hết cột chứa nó */
+}
+.field-group.date-time-pickers input.p-inputtext.p-component{
+    padding: 13px 10px;
+}
+#branchDropdown{
+    padding: 2px 0;
+}
+.add-appointment-dialog .field-group label {
+    display: block; /* Đảm bảo label nằm trên một dòng riêng */
+    margin-bottom: 0.5rem; /* Khoảng cách giữa label và input */
+    font-weight: 600; /* Đậm hơn */
+    color: #495057; /* Màu chữ tiêu chuẩn */
+    font-size: 0.95rem;
+}
+
+/* Input Group (Nếu bạn dùng InputText với button) */
+.add-appointment-dialog .p-inputgroup .p-inputtext {
+    flex-grow: 1; /* Cho phép inputtext chiếm hết không gian còn lại */
+}
+
+/* Date and Time Pickers */
+.add-appointment-dialog .date-time-pickers {
+    display: flex;
+    flex-wrap: wrap; /* Cho phép xuống dòng trên màn hình nhỏ */
+    gap: 1.5rem; /* Khoảng cách giữa các phần tử */
+    /* align-items: center; */ /* Bỏ căn giữa để label nằm trên input */
+}
+.add-appointment-dialog .date-time-pickers > div {
+    flex: 1; /* Mỗi cặp label-calendar sẽ chiếm 1 phần bằng nhau */
+    min-width: 180px; /* Đảm bảo không quá nhỏ */
+}
+
+.add-appointment-dialog .date-time-pickers .p-calendar {
+    width: 100%; /* Cho calendar chiếm hết chiều rộng của div cha */
+}
+
+/* Form Divider */
+.form-divider {
+    border: 0;
+    border-top: 1px dashed #e0e0e0; /* Đường kẻ đứt mảnh */
+    margin: 1.5rem 0; /* Khoảng cách trên dưới */
+}
+
+/* SELECTED SERVICE ITEM STYLES */
+.selected-services-list {
+    margin-top: 1rem;
+}
+.selected-service-item {
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background-color: #fcfcfc;
+    position: relative;
+}
+
+.selected-service-item .service-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    flex-wrap: wrap; /* Cho phép xuống dòng nếu tiêu đề dài */
+    gap: 0.5rem;
+}
+
+.selected-service-item .service-index {
+    font-weight: bold;
+    margin-right: 0.25rem;
+    color: #007bff;
+    font-size: 1.1rem;
+}
+
+.selected-service-item strong {
+    font-size: 1.05rem;
+    color: #343a40;
+}
+
+.selected-service-item .service-duration {
+    margin-left: 0.25rem;
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+.selected-service-item .delete-service-btn {
+    margin-left: auto;
+    color: #dc3545 !important;
+    border: none;
+    background: transparent !important;
+    padding: 0.25rem; /* Nhỏ hơn một chút */
+    min-width: unset; /* Bỏ min-width mặc định của button */
+}
+.selected-service-item .delete-service-btn:hover {
+    background-color: rgba(220, 53, 69, 0.1) !important;
+}
+
+.selected-service-item .service-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+}
+.appointment-status-filters span.p-button-label.p-c {
+    color: #555;
+}
+.selected-service-item .quantity-control {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.selected-service-item .quantity-control .p-button {
+    min-width: 2rem; /* Chiều rộng cố định cho nút +/- */
+    padding: 0.25rem 0.5rem;
+    height: 2.25rem;
+    border: none;
+    border-radius: 0;
+}
+
+.selected-service-item .quantity-control .quantity-input.p-inputnumber-sm {
+    width: 3rem; /* Chiều rộng cho input số lượng */
+    text-align: center;
+    border: none;
+    border-left: 1px solid #ced4da;
+    border-right: 1px solid #ced4da;
+    height: 2.25rem;
+    font-size: 0.9rem;
+}
+/* Ẩn mũi tên mặc định của input number */
+.selected-service-item .quantity-control .quantity-input input::-webkit-outer-spin-button,
+.selected-service-item .quantity-control .quantity-input input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+.selected-service-item .quantity-control .quantity-input input[type=number] {
+    -moz-appearance: textfield;
+}
+
+.selected-service-item .calculated-time {
+    font-weight: bold;
+    color: #7A5C32; /* Màu xanh lá cây cho thời gian */
+    white-space: nowrap; /* Ngăn không cho xuống dòng */
+    margin-right: 0.5rem;
+}
+span.p-button-label.p-c{
+    color:white;
+}
+.selected-service-item .p-dropdown,
+.selected-service-item .p-autocomplete { /* Áp dụng cho cả dropdown và autocomplete nếu có */
+    min-width: 120px;
+    flex-grow: 1;
+    height: 2.25rem; /* Chiều cao khớp với input number */
+}
+/* Điều chỉnh kích thước của input trong dropdown */
+.selected-service-item .p-dropdown .p-inputtext,
+.selected-service-item .p-autocomplete .p-inputtext {
+    padding: 0.5rem 0.75rem !important;
+    font-size: 0.9rem !important;
+    height: 100% !important; /* Đảm bảo input chiếm hết chiều cao dropdown */
+}
+
+
+/* Add Service Section (Nút Chọn dịch vụ) */
+.add-service-section {
+    text-align: center;
+    margin: 1.5rem 0;
+}
+.add-service-section .p-button-text {
+    font-size: 1rem;
+}
+.add-service-section .p-button-lg {
+    padding: 0.75rem 1.25rem;
+    width: 50%;
+    color: white;
+}
+
+/* Radio Button Group (Trạng thái) */
+.p-field-radiobutton-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.p-field-radiobutton {
+    display: flex;
+    align-items: center !important;
+    gap: 0.5rem;
+}
+
+/* Service Selection Dialog (khi bấm Chọn dịch vụ) */
+.service-selection-dialog .p-dialog-content {
+    padding: 1.5rem;
+}
+.service-list-checkboxes .p-field-checkbox {
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+}
+.service-list-checkboxes .p-field-checkbox label {
+    margin-left: 0.5rem;
+    font-size: 0.95rem;
+    color: #343a40;
+}
+
+/* Client info display after selection */
+.selected-client-info {
+    border: 1px dashed #ced4da;
+    border-radius: 4px;
+    padding: 0.75rem;
+    margin-top: 0.75rem;
+    background-color: #f8f9fa;
+    font-size: 0.9rem;
+    color: #495057;
+}
+
+.selected-client-info p {
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* REQUIRED ASTERISK */
+.required-asterisk {
+    color: #e30000;
+    margin-left: 0.25rem;
+}
+
+/* Lỗi validation */
+.p-error {
+    color: #e30000;
+    font-size: 0.8rem;
+    margin-top: 0.25rem;
+    display: block;
+}
+
+/* Input validation border */
+.p-invalid {
+    border-color: #e30000 !important;
+}
+.SoLuong-control input.p-inputnumber-input.p-inputtext.p-component.p-filled{
+    width: 50px !important;
+}
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .add-appointment-dialog {
+        width: 90vw !important; /* Rộng hơn trên màn hình nhỏ hơn */
+    }
+    .selected-service-item .service-controls {
+        flex-direction: column; /* Xếp dọc các control trên màn hình nhỏ */
+        align-items: flex-start; /* Căn trái */
+    }
+    .selected-service-item .p-dropdown,
+    .selected-service-item .p-autocomplete,
+    .selected-service-item .quantity-control {
+        width: 100%; /* Chiếm toàn bộ chiều rộng */
+        margin-bottom: 0.5rem;
+    }
+    .add-appointment-dialog .date-time-pickers {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .add-appointment-dialog .date-time-pickers > div {
+        min-width: unset;
+        width: 100%;
+    }
+}
+.grid.grid-cols-4.gap-2 span.p-button-label.p-c{
+    color: #6c757d;
+}
+span.p-button-label.p-c {
+    color: #fff;
+}

@@ -1,0 +1,14 @@
+{
+	"id": "38b978ef-3586-4ddd-87e8-4cfa0d98720d",
+	"values": [
+		{
+			"key": "API_PREFIX01",
+			"value": "",
+			"type": "default"
+		}
+	],
+	"name": "Globals",
+	"_postman_variable_scope": "globals",
+	"_postman_exported_at": "2025-03-23T07:59:46.406Z",
+	"_postman_exported_using": "Postman/11.37.5"
+}
